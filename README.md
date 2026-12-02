@@ -1,4 +1,4 @@
 # python-fundamentals
 This is my first Git repository.
 <br>
-Created by MahySathya.
+Created by MahySathya(smec technologies).
