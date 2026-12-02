@@ -1,2 +1,3 @@
 # python-fundamentals
-This is my first git repository
+This is my first Git repository.
+Created by MahySathya.
